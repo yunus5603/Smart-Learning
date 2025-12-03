@@ -115,6 +115,14 @@
                             <p class="mb-8">Let's personalize your learning experience to help you achieve your goals faster.</p>
                             <form id="preferences-form">
                                 <div class="form-group">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="onboarding-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="onboarding-email" required>
+                                </div>
+                                <div class="form-group">
                                     <label class="form-label">What are you interested in learning? (Select all that apply)</label>
                                     <div class="checkbox-group">
                                         <label class="checkbox-label">
@@ -158,6 +166,12 @@
                                         <label class="checkbox-label">
                                             <input type="checkbox" name="formats" value="Interactive"> Interactive Tutorials
                                         </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="formats" value="Flashcards"> Flashcards
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="formats" value="Shorts"> Shorts/Reels
+                                        </label>
                                     </div>
                                 </div>
                                 <div class="form-group">
@@ -185,7 +199,20 @@
                                         <label class="checkbox-label">
                                             <input type="checkbox" name="entertainment" value="Science"> Science & Research
                                         </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="entertainment" value="Movies"> Movies
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="entertainment" value="Web Series"> Web Series
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="entertainment" value="Instagram Reels"> Instagram Reels
+                                        </label>
                                     </div>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">What is your main learning goal?</label>
+                                    <input type="text" class="form-control" id="learning-goal" placeholder="e.g., Become a full-stack developer" required>
                                 </div>
                                 <button type="submit" class="btn btn--primary btn--full-width">Complete Setup & Start Learning</button>
                             </form>
@@ -466,6 +493,201 @@
                                 <div class="progress-fill" id="progress-fill"></div>
                             </div>
                             <span id="progress-text">0% Complete</span>
+                                        <!-- Achievements will be populated here -->
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+
+                        <!-- Library View -->
+                        <div class="view" id="library-view">
+                            <div class="library-header">
+                                <h1>📚 Content Library</h1>
+                                <div class="library-controls">
+                                    <div class="search-box">
+                                        <input type="text" class="form-control" id="search-input" placeholder="Search courses, topics, or tags...">
+                                    </div>
+                                    <select class="form-control" id="category-filter">
+                                        <option value="all">All Categories</option>
+                                        <option value="Programming">Programming</option>
+                                        <option value="Design">Design</option>
+                                        <option value="AI">AI & ML</option>
+                                        <option value="Business">Business</option>
+                                    </select>
+                                    <select class="form-control" id="format-filter">
+                                        <option value="all">All Formats</option>
+                                        <option value="Video">Videos</option>
+                                        <option value="Article">Articles</option>
+                                        <option value="Interactive">Interactive</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="content-grid" id="library-content">
+                                <!-- Library content will be populated here -->
+                            </div>
+                        </div>
+
+                        <!-- Learning View -->
+                        <div class="view" id="learning-view">
+                            <h1>🎯 My Learning</h1>
+                            <div class="learning-sections">
+                                <section class="learning-section">
+                                    <h2>📖 In Progress</h2>
+                                    <div class="content-grid" id="in-progress-content">
+                                        <!-- In progress content will be populated here -->
+                                    </div>
+                                </section>
+                                <section class="learning-section">
+                                    <h2>🔖 Bookmarked</h2>
+                                    <div class="content-grid" id="bookmarked-content">
+                                        <!-- Bookmarked content will be populated here -->
+                                    </div>
+                                </section>
+                                <section class="learning-section">
+                                    <h2>✅ Completed</h2>
+                                    <div class="content-grid" id="completed-content-section">
+                                        <!-- Completed content will be populated here -->
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+
+                        <!-- Analytics View -->
+                        <div class="view" id="analytics-view">
+                            <h1>📈 Learning Analytics</h1>
+                            <div class="analytics-grid">
+                                <div class="analytics-card">
+                                    <h3>🕒 Weekly Learning Time</h3>
+                                    <div class="analytics-chart">
+                                        <div class="chart-placeholder">
+                                            <div class="chart-bars">
+                                                <div class="chart-bar" style="height: 60%">
+                                                    <span class="chart-label">Mon</span>
+                                                    <span class="chart-value">45m</span>
+                                                </div>
+                                                <div class="chart-bar" style="height: 80%">
+                                                    <span class="chart-label">Tue</span>
+                                                    <span class="chart-value">60m</span>
+                                                </div>
+                                                <div class="chart-bar" style="height: 40%">
+                                                    <span class="chart-label">Wed</span>
+                                                    <span class="chart-value">30m</span>
+                                                </div>
+                                                <div class="chart-bar" style="height: 90%">
+                                                    <span class="chart-label">Thu</span>
+                                                    <span class="chart-value">70m</span>
+                                                </div>
+                                                <div class="chart-bar" style="height: 50%">
+                                                    <span class="chart-label">Fri</span>
+                                                    <span class="chart-value">40m</span>
+                                                </div>
+                                                <div class="chart-bar" style="height: 70%">
+                                                    <span class="chart-label">Sat</span>
+                                                    <span class="chart-value">55m</span>
+                                                </div>
+                                                <div class="chart-bar" style="height: 85%">
+                                                    <span class="chart-label">Sun</span>
+                                                    <span class="chart-value">65m</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="analytics-card">
+                                    <h3>📊 Subject Progress</h3>
+                                    <div class="progress-list">
+                                        <div class="progress-item">
+                                            <span class="progress-label">Programming</span>
+                                            <div class="progress-bar">
+                                                <div class="progress-fill" style="width: 75%"></div>
+                                            </div>
+                                            <span class="progress-percent">75%</span>
+                                        </div>
+                                        <div class="progress-item">
+                                            <span class="progress-label">Design</span>
+                                            <div class="progress-bar">
+                                                <div class="progress-fill" style="width: 45%"></div>
+                                            </div>
+                                            <span class="progress-percent">45%</span>
+                                        </div>
+                                        <div class="progress-item">
+                                            <span class="progress-label">AI & ML</span>
+                                            <div class="progress-bar">
+                                                <div class="progress-fill" style="width: 30%"></div>
+                                            </div>
+                                            <span class="progress-percent">30%</span>
+                                        </div>
+                                        <div class="progress-item">
+                                            <span class="progress-label">Business</span>
+                                            <div class="progress-bar">
+                                                <div class="progress-fill" style="width: 60%"></div>
+                                            </div>
+                                            <span class="progress-percent">60%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profile View -->
+                        <div class="view" id="profile-view">
+                            <h1>👤 Profile Settings</h1>
+                            <div class="profile-sections">
+                                <section class="profile-section">
+                                    <h2>Personal Information</h2>
+                                    <form id="profile-form">
+                                        <div class="form-group">
+                                            <label class="form-label">Full Name</label>
+                                            <input type="text" class="form-control" id="profile-name" value="John Doe">
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">Email</label>
+                                            <input type="email" class="form-control" id="profile-email" value="demo@example.com">
+                                        </div>
+                                        <button type="submit" class="btn btn--primary">Update Profile</button>
+                                    </form>
+                                </section>
+                                <section class="profile-section">
+                                    <h2>Learning Preferences</h2>
+                                    <div class="preferences-display" id="preferences-display">
+                                        <!-- Preferences will be populated here -->
+                                    </div>
+                                    <button class="btn btn--outline" id="edit-preferences">Edit Preferences</button>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Viewer Modal -->
+        <div class="modal" id="content-modal">
+            <div class="modal__backdrop"></div>
+            <div class="modal__content">
+                <div class="modal__header">
+                    <h2 id="modal-title">Content Title</h2>
+                    <button class="modal__close" id="close-modal">×</button>
+                </div>
+                <div class="modal__body">
+                    <div class="content-viewer">
+                        <div class="content-info">
+                            <div class="content-meta">
+                                <span class="content-type" id="modal-type">Video</span>
+                                <span class="content-duration" id="modal-duration">25 min</span>
+                                <span class="content-difficulty" id="modal-difficulty">Beginner</span>
+                            </div>
+                            <p id="modal-description">Content description goes here</p>
+                        </div>
+                        <div class="content-actions">
+                            <button class="btn btn--primary" id="start-learning">Start Learning</button>
+                            <button class="btn btn--outline" id="bookmark-btn">Bookmark</button>
+                        </div>
+                        <div class="content-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress-fill"></div>
+                            </div>
+                            <span id="progress-text">0% Complete</span>
                         </div>
                     </div>
                 </div>
@@ -473,6 +695,20 @@
         </div>
     </main>
 
+    <!-- Module Scripts - Load before main app -->
+    <script src="utils/storage-manager.js"></script>
+    <script src="utils/xp-calculator.js"></script>
+    <script src="utils/spaced-repetition.js"></script>
+    <script src="utils/analytics-tracker.js"></script>
+    <script src="data-models.js"></script>
+    <script src="modules/theme-engine.js"></script>
+    <script src="modules/recommendation-engine.js"></script>
+    <script src="modules/quiz-system.js"></script>
+    <script src="modules/flashcard-system.js"></script>
+    <script src="data/quiz-content.js"></script>
+    <script src="data/flashcard-decks.js"></script>
+    
+    <!-- Main Application Script -->
     <script src="app.js"></script>
 </body>
 </html>
